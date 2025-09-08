@@ -102,15 +102,14 @@ echo "REACT_APP_API_URL=http://127.0.0.1:8000" > .env
 
 # Start React development server
 npm start
-# Frontend will be running at http://localhost:3000
-
+Frontend will be running at http://localhost:3000
 
 # Run database migrations
 python manage.py migrate
 
 # Start the backend server
 python manage.py runserver
-# Backend: http://127.0.0.1:8000
+Backend: http://127.0.0.1:8000
 ---
 ### Env Setup
 
