@@ -68,9 +68,11 @@ Follow these steps to run the project locally:
 
 ---
 
-### Backend Setup (Django)  
+### Technical Setups 
 
 ```bash
+### Backend Setup (Django)
+
 # Clone the repository
 git clone https://github.com/Ishaan145/Sebi-Invester-Education-Platform.git
 cd InvestSikho/backend
