@@ -84,6 +84,7 @@ pip install -r requirements.txt
 
 # Set up environment variables
 cp .env.example .env
+---
 
 ### Frontend Setup (React)
 
@@ -108,7 +109,7 @@ python manage.py migrate
 # Start the backend server
 python manage.py runserver
 # Backend: http://127.0.0.1:8000
-
+---
 ### Env Setup
 
 # Django Settings
@@ -121,7 +122,7 @@ MONGO_URI='mongodb://localhost:27017/investsikho_logs'
 
 # Google Gemini API Key
 GEMINI_API_KEY='your-google-gemini-api-key'
-
+---
 ### Api Endpoints
 
 | Method | Endpoint                  | Description                                 |
